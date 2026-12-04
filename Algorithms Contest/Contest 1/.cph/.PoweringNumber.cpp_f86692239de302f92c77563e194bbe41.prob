@@ -1,0 +1,1 @@
+{"name":"Local: PoweringNumber","url":"d:\\Uni\\Algo\\Codes\\Algorithms Contest\\Contest 1\\PoweringNumber.cpp","tests":[{"id":1792841838824,"input":"3\n3 4\n2 8\n123 123\n","output":"81\n256\n921450052\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Uni\\Algo\\Codes\\Algorithms Contest\\Contest 1\\PoweringNumber.cpp","group":"local","local":true}

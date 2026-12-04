@@ -1,0 +1,1 @@
+{"name":"Local: H - Vacation","url":"d:\\Uni\\Algorithm\\Codes\\Algorithms Contest\\Contest 2\\H - Vacation.cpp","tests":[{"id":1793992806896,"input":"3\n10 40 70\n20 50 80\n30 60 90\n","output":"210"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Uni\\Algorithm\\Codes\\Algorithms Contest\\Contest 2\\H - Vacation.cpp","group":"local","local":true}

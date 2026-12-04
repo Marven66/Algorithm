@@ -1,0 +1,1 @@
+{"name":"Local: b","url":"d:\\Uni\\Algo\\Codes\\Algorithms Contest\\Contest 1\\b.cpp","tests":[{"id":1792766026559,"input":"5\n3 10 8 6 11\n4\n1\n10\n3\n11\n","output":"0\n4\n1\n5\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Uni\\Algo\\Codes\\Algorithms Contest\\Contest 1\\b.cpp","group":"local","local":true}
